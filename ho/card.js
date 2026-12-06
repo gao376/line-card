@@ -2,7 +2,7 @@
 // 內容全部取自 https://lukymasterho.com/（2026-12-06）。改名片只要改 CONFIG。
 (function (root) {
   const CONFIG = {
-    liffId: "LIFF_ID_TBD",
+    liffId: "2011321052-7HJHK8cF",
     addFriendUrl: "https://line.me/ti/p/2Bd7RTBer5",       // 網站上的 LINE 預約連結
     photoUrl: "https://gao376.github.io/line-card/ho/img/ho-hero.jpg",
     name: "福星何大師",
