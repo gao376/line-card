@@ -1,0 +1,613 @@
+{
+  "type": "flex",
+  "altText": "福星何大師｜AI 實戰教學・命理風水 的電子名片",
+  "contents": {
+    "type": "carousel",
+    "contents": [
+      {
+        "type": "bubble",
+        "size": "mega",
+        "hero": {
+          "type": "image",
+          "url": "https://gao376.github.io/line-card/ho/img/ho-hero.jpg",
+          "size": "full",
+          "aspectRatio": "4:5",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "官網",
+            "uri": "https://lukymasterho.com/"
+          }
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "sm",
+          "paddingAll": "12px",
+          "contents": [
+            {
+              "type": "button",
+              "style": "primary",
+              "color": "#142D4E",
+              "height": "md",
+              "action": {
+                "type": "uri",
+                "label": "+ 加 LINE 好友",
+                "uri": "https://line.me/ti/p/2Bd7RTBer5"
+              }
+            },
+            {
+              "type": "button",
+              "style": "secondary",
+              "color": "#EFE6D3",
+              "height": "md",
+              "action": {
+                "type": "uri",
+                "label": "分享這張名片",
+                "uri": "https://liff.line.me/LIFF_ID_TBD"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "header": {
+          "type": "box",
+          "layout": "vertical",
+          "paddingAll": "20px",
+          "background": {
+            "type": "linearGradient",
+            "angle": "135deg",
+            "startColor": "#0E203A",
+            "endColor": "#1C3E68"
+          },
+          "contents": [
+            {
+              "type": "text",
+              "text": "SERVICES",
+              "size": "xs",
+              "color": "#C9A86C",
+              "weight": "bold"
+            },
+            {
+              "type": "text",
+              "text": "課程與服務",
+              "size": "xl",
+              "color": "#F4EEE2",
+              "weight": "bold",
+              "margin": "sm"
+            }
+          ]
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "paddingAll": "20px",
+          "spacing": "lg",
+          "backgroundColor": "#FFFFFF",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "md",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "width": "28px",
+                  "height": "28px",
+                  "cornerRadius": "14px",
+                  "backgroundColor": "#EFE6D3",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "flex": 0,
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "1",
+                      "size": "sm",
+                      "color": "#8A6A35",
+                      "weight": "bold",
+                      "align": "center"
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "AI 實戰教學",
+                      "size": "md",
+                      "weight": "bold",
+                      "color": "#142D4E"
+                    },
+                    {
+                      "type": "text",
+                      "text": "ChatGPT・AI 簡報・短影音・AI Agent，零基礎可學",
+                      "size": "xs",
+                      "color": "#58616B",
+                      "wrap": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "md",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "width": "28px",
+                  "height": "28px",
+                  "cornerRadius": "14px",
+                  "backgroundColor": "#EFE6D3",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "flex": 0,
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "2",
+                      "size": "sm",
+                      "color": "#8A6A35",
+                      "weight": "bold",
+                      "align": "center"
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "AI 團課與家教",
+                      "size": "md",
+                      "weight": "bold",
+                      "color": "#142D4E"
+                    },
+                    {
+                      "type": "text",
+                      "text": "企業內訓、社團講座、一對一家教",
+                      "size": "xs",
+                      "color": "#58616B",
+                      "wrap": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "md",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "width": "28px",
+                  "height": "28px",
+                  "cornerRadius": "14px",
+                  "backgroundColor": "#EFE6D3",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "flex": 0,
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "3",
+                      "size": "sm",
+                      "color": "#8A6A35",
+                      "weight": "bold",
+                      "align": "center"
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "用 AI 學命理",
+                      "size": "md",
+                      "weight": "bold",
+                      "color": "#142D4E"
+                    },
+                    {
+                      "type": "text",
+                      "text": "AI 輔助排盤解盤・命理師 AI 行銷",
+                      "size": "xs",
+                      "color": "#58616B",
+                      "wrap": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "md",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "width": "28px",
+                  "height": "28px",
+                  "cornerRadius": "14px",
+                  "backgroundColor": "#EFE6D3",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "flex": 0,
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "4",
+                      "size": "sm",
+                      "color": "#8A6A35",
+                      "weight": "bold",
+                      "align": "center"
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "命理課程",
+                      "size": "md",
+                      "weight": "bold",
+                      "color": "#142D4E"
+                    },
+                    {
+                      "type": "text",
+                      "text": "八字・紫微斗數・塔羅・易經・奇門遁甲",
+                      "size": "xs",
+                      "color": "#58616B",
+                      "wrap": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "md",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "width": "28px",
+                  "height": "28px",
+                  "cornerRadius": "14px",
+                  "backgroundColor": "#EFE6D3",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "flex": 0,
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "5",
+                      "size": "sm",
+                      "color": "#8A6A35",
+                      "weight": "bold",
+                      "align": "center"
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "論命與風水",
+                      "size": "md",
+                      "weight": "bold",
+                      "color": "#142D4E"
+                    },
+                    {
+                      "type": "text",
+                      "text": "個人諮詢・辦公室・店面・居家風水",
+                      "size": "xs",
+                      "color": "#58616B",
+                      "wrap": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "汐止 AI 衛星扶輪社創社主席・BNI 永工分會 AI 組長・26 年命理研究經驗",
+              "size": "xxs",
+              "color": "#58616B",
+              "wrap": true,
+              "margin": "lg"
+            }
+          ]
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "sm",
+          "paddingAll": "12px",
+          "contents": [
+            {
+              "type": "button",
+              "style": "primary",
+              "color": "#142D4E",
+              "height": "md",
+              "action": {
+                "type": "uri",
+                "label": "+ 加 LINE 好友",
+                "uri": "https://line.me/ti/p/2Bd7RTBer5"
+              }
+            },
+            {
+              "type": "button",
+              "style": "secondary",
+              "color": "#EFE6D3",
+              "height": "md",
+              "action": {
+                "type": "uri",
+                "label": "分享這張名片",
+                "uri": "https://liff.line.me/LIFF_ID_TBD"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "header": {
+          "type": "box",
+          "layout": "vertical",
+          "paddingAll": "20px",
+          "background": {
+            "type": "linearGradient",
+            "angle": "135deg",
+            "startColor": "#0E203A",
+            "endColor": "#1C3E68"
+          },
+          "contents": [
+            {
+              "type": "text",
+              "text": "CONTACT",
+              "size": "xs",
+              "color": "#C9A86C",
+              "weight": "bold"
+            },
+            {
+              "type": "text",
+              "text": "預約與聯絡",
+              "size": "xl",
+              "color": "#F4EEE2",
+              "weight": "bold",
+              "margin": "sm"
+            }
+          ]
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "paddingAll": "20px",
+          "spacing": "md",
+          "backgroundColor": "#FFFFFF",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "paddingAll": "12px",
+              "cornerRadius": "10px",
+              "backgroundColor": "#F7F3EA",
+              "action": {
+                "type": "uri",
+                "label": "電話（點一下撥打）",
+                "uri": "tel:0915202659"
+              },
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "電話（點一下撥打）",
+                  "size": "xxs",
+                  "color": "#58616B"
+                },
+                {
+                  "type": "text",
+                  "text": "0915-202-659",
+                  "size": "md",
+                  "color": "#142D4E",
+                  "weight": "bold",
+                  "wrap": true
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "paddingAll": "12px",
+              "cornerRadius": "10px",
+              "backgroundColor": "#F7F3EA",
+              "action": {
+                "type": "uri",
+                "label": "麟光站實體教室（點開 Google 地圖",
+                "uri": "https://maps.app.goo.gl/hfnw888fRozn9VDS7"
+              },
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "麟光站實體教室（點開 Google 地圖）",
+                  "size": "xxs",
+                  "color": "#58616B"
+                },
+                {
+                  "type": "text",
+                  "text": "台北市和平東路三段 391 巷 9 號",
+                  "size": "md",
+                  "color": "#142D4E",
+                  "weight": "bold",
+                  "wrap": true
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "捷運麟光站附近・全聯對面｜週一至週日 10:00–22:00（請先 LINE 預約）",
+              "size": "xxs",
+              "color": "#58616B",
+              "wrap": true
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "paddingAll": "12px",
+              "cornerRadius": "10px",
+              "backgroundColor": "#F7F3EA",
+              "action": {
+                "type": "uri",
+                "label": "官網",
+                "uri": "https://lukymasterho.com/"
+              },
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "官網",
+                  "size": "xxs",
+                  "color": "#58616B"
+                },
+                {
+                  "type": "text",
+                  "text": "lukymasterho.com",
+                  "size": "md",
+                  "color": "#142D4E",
+                  "weight": "bold",
+                  "wrap": true
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "margin": "md",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "paddingAll": "8px",
+                  "cornerRadius": "16px",
+                  "backgroundColor": "#EFE6D3",
+                  "flex": 1,
+                  "action": {
+                    "type": "uri",
+                    "label": "Facebook",
+                    "uri": "https://www.facebook.com/share/1HLQ6x8Kpu/?mibextid=wwXIfr"
+                  },
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "Facebook",
+                      "size": "xs",
+                      "color": "#8A6A35",
+                      "weight": "bold",
+                      "align": "center"
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "paddingAll": "8px",
+                  "cornerRadius": "16px",
+                  "backgroundColor": "#EFE6D3",
+                  "flex": 1,
+                  "action": {
+                    "type": "uri",
+                    "label": "Instagram",
+                    "uri": "https://www.instagram.com/ian09270927"
+                  },
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "Instagram",
+                      "size": "xs",
+                      "color": "#8A6A35",
+                      "weight": "bold",
+                      "align": "center"
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "paddingAll": "8px",
+                  "cornerRadius": "16px",
+                  "backgroundColor": "#EFE6D3",
+                  "flex": 1,
+                  "action": {
+                    "type": "uri",
+                    "label": "YouTube",
+                    "uri": "https://www.youtube.com/@%E7%A6%8F%E6%98%9F%E4%BD%95%E5%A4%A7%E5%B8%AB"
+                  },
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "YouTube",
+                      "size": "xs",
+                      "color": "#8A6A35",
+                      "weight": "bold",
+                      "align": "center"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "sm",
+          "paddingAll": "12px",
+          "contents": [
+            {
+              "type": "button",
+              "style": "primary",
+              "color": "#142D4E",
+              "height": "md",
+              "action": {
+                "type": "uri",
+                "label": "+ 加 LINE 好友",
+                "uri": "https://line.me/ti/p/2Bd7RTBer5"
+              }
+            },
+            {
+              "type": "button",
+              "style": "secondary",
+              "color": "#EFE6D3",
+              "height": "md",
+              "action": {
+                "type": "uri",
+                "label": "分享這張名片",
+                "uri": "https://liff.line.me/LIFF_ID_TBD"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
